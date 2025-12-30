@@ -1,0 +1,7 @@
+.git
+.venv
+__pycache__
+*.pyc
+.env
+output.log
+# We do NOT ignore uv.lock because uv needs it for --frozen builds
